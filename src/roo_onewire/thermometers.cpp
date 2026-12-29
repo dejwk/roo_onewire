@@ -188,7 +188,7 @@ bool Thermometers::initThermometer(RomCode rom_code,
       if (scratchpad[4] != 0xFF || scratchpad[5] != 0xFF) {
         // Per DS1820 and DS18S20 datasheet, reading bytes 4 and 5 always
         // returns 1s.
-        // https://datasheetspdf.com/pdf-down/D/S/1/DS1820_Dallas.pdf
+        // https://datasheets.pro/pdf/ds1820
         // https://www.analog.com/media/en/technical-documentation/data-sheets/DS18S20.pdf
         LOG(ERROR) << "Bogus scratchpad content for (supposedly) DS18S20 "
                    << rom_code << ": " << scratchpad[4] << ", "
