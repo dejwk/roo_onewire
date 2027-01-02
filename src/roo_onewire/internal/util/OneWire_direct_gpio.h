@@ -8,6 +8,7 @@
 #include <stdint.h>
 
 #ifdef ARDUINO_ARCH_ESP32
+#include <Arduino.h>
 #include <driver/gpio.h>
 #ifdef __has_include
 #if __has_include(<hal/gpio_ll.h>)
